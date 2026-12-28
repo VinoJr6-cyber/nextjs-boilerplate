@@ -1,65 +1,22 @@
-import Image from "next/image";
-
-export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
-}
+const projects = [
+ {n:"01",name:"VATAR MONEY / LagosLife",type:"DIGITAL PLATFORM · PRODUCT ECOSYSTEM",desc:"A connected digital platform bringing together player experiences, account systems, payments, community features, and an evolving product ecosystem.",tags:["Product thinking","Web development","Platform systems"],tone:"lime",status:"FEATURED BUILD"},
+ {n:"02",name:"FLIGHT",type:"INTERACTIVE EXPERIENCE · 3D CONCEPT",desc:"A drone-flight experience concept focused on immersive environments, intuitive controls, and a flexible experience across desktop and mobile.",tags:["Interactive design","3D experience","Mobile controls"],tone:"blue",status:"IN DEVELOPMENT"},
+ {n:"03",name:"STUDENTS MARKETPLACE",type:"COMMERCE CONCEPT · STUDENT TOOLS",desc:"A marketplace direction designed to make useful digital products and student-focused services easier to discover and access.",tags:["Marketplace","User experience","Digital products"],tone:"orange",status:"CONCEPT"},
+ {n:"04",name:"MR. BARRY'S HUB",type:"DIGITAL SERVICES · BRAND EXPERIENCE",desc:"A digital-services brand concept built around clear offers, accessible pricing, and simple customer journeys.",tags:["Brand building","Web experience","Digital services"],tone:"violet",status:"SELECTED WORK"}
+];
+const capabilities=[
+ ["01","Web development","Responsive websites and interfaces designed around real user needs."],
+ ["02","Product building","Turning an idea into a structured, usable digital product."],
+ ["03","Automation & systems","Exploring practical workflows that reduce repetitive work."],
+ ["04","Cybersecurity","A growing focus on safer applications, security fundamentals, and responsible practice."]
+];
+export default function Home(){return <main>
+<header className="topbar"><a className="brand" href="#home"><span className="brand-mark">M<span>.</span></span><span>MR.BARRY</span></a><nav className="nav-links"><a href="#work">Work</a><a href="#capabilities">Capabilities</a><a href="#about">About</a></nav><a className="nav-cta" href="#contact">Let&apos;s talk <span>↗</span></a></header>
+<section className="hero section-wrap" id="home"><div className="hero-copy"><div className="eyebrow"><i/> INDEPENDENT DEVELOPER & DIGITAL BUILDER</div><h1>Ideas into<br/><span>working</span> digital<br/>experiences.</h1><p className="hero-lede">I&apos;m MR.BARRY. I explore, design, and build digital products — from web experiences to connected platforms and practical tools.</p><div className="hero-actions"><a className="button button-primary" href="#work">Explore my work <b>↘</b></a><a className="text-link" href="#about">A little about me <span>↗</span></a></div><div className="hero-footnote"><span>BASED IN GHANA</span><span>OPEN TO BUILDING WHAT&apos;S NEXT</span></div></div>
+<div className="hero-art"><div className="art-grid"/><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="orbit orbit-three"/><div className="core"><div className="core-inner">M<span>.</span></div></div><div className="float-card float-card-top"><i/> BUILD / CREATE</div><div className="float-card float-card-bottom"><span className="bars"><i/><i/><i/><i/></span> IDEAS IN MOTION</div><div className="art-caption">FIG. 01 — THE BUILDING MINDSET</div></div></section>
+<section className="intro-band"><div className="section-wrap intro-inner"><span className="section-kicker">WHAT I DO</span><p>I enjoy making technology <em>useful</em> — building thoughtful interfaces, connecting systems, and turning ambitious ideas into experiences people can actually use.</p><span className="intro-index">01 / 04</span></div></section>
+<section className="work-section section-wrap" id="work"><div className="section-heading"><div><span className="section-kicker">SELECTED WORK</span><h2>Things I&apos;m<br/><span>building.</span></h2></div><p>A selection of projects, experiments, and product directions. Each one is a chance to learn, solve a problem, and make something better.</p></div><div className="project-grid">{projects.map(x=><article className={`project-card ${x.tone}`} key={x.n}><div className="project-visual"><div className="visual-top"><span>MRB / PROJECT {x.n}</span><span>↗</span></div><div className="visual-shape"><div className="shape-ring ring-a"/><div className="shape-ring ring-b"/><div className="shape-core">{x.n}</div></div><div className="visual-bottom"><span>{x.status}</span><span>✳</span></div></div><div className="project-meta"><span>{x.type}</span><span>{x.n}</span></div><h3>{x.name}</h3><p>{x.desc}</p><div className="tag-row">{x.tags.map(t=><span key={t}>{t}</span>)}</div></article>)}</div></section>
+<section className="capabilities-section" id="capabilities"><div className="section-wrap"><div className="section-heading"><div><span className="section-kicker">CAPABILITIES</span><h2>Curious by nature.<br/><span>Builder by habit.</span></h2></div><p>I like working across disciplines — learning how the pieces fit together and choosing the right tools for the job.</p></div><div className="capability-list">{capabilities.map(([n,t,d])=><div className="capability-row" key={n}><span className="cap-number">{n}</span><h3>{t}</h3><p>{d}</p><span className="cap-arrow">↗</span></div>)}</div><div className="stack-line"><span>AREAS I WORK WITH</span><div>HTML <b>·</b> CSS <b>·</b> JavaScript <b>·</b> Python <b>·</b> React / Next.js <b>·</b> APIs <b>·</b> Git</div></div></div></section>
+<section className="about-section section-wrap" id="about"><div><span className="section-kicker">A LITTLE ABOUT ME</span><div className="about-symbol">M<span>.</span></div></div><div className="about-copy"><h2>Always learning.<br/>Always <span>making.</span></h2><p className="about-lede">I&apos;m a technology enthusiast with a builder&apos;s mindset. I enjoy exploring how software works, solving problems, and creating digital experiences that feel clear, useful, and considered.</p><p>My projects are where I experiment, improve my craft, and turn ideas into something tangible. I believe good technology should work well, feel simple to use, and keep getting better.</p><a className="text-link" href="https://github.com/VinoJr6-cyber" target="_blank" rel="noreferrer">Find me on GitHub <span>↗</span></a></div></section>
+<section className="contact-section" id="contact"><div className="section-wrap contact-inner"><span className="section-kicker">HAVE SOMETHING IN MIND?</span><h2>Let&apos;s make<br/><span>it happen.</span></h2><p>Have an idea, a project, or a problem worth solving? I&apos;d like to hear about it.</p><a className="button button-light" href="https://github.com/VinoJr6-cyber" target="_blank" rel="noreferrer">Connect with me <b>↗</b></a><div className="contact-orbit"/></div></section>
+<footer className="footer section-wrap"><a className="brand" href="#home"><span className="brand-mark">M<span>.</span></span><span>MR.BARRY</span></a><span>Independent developer · Ghana</span><span>© {new Date().getFullYear()} MR.BARRY. Built with curiosity.</span></footer></main>}
